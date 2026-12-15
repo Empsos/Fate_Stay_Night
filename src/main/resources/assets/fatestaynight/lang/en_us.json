@@ -1,0 +1,13 @@
+{
+  "itemGroup.fatestaynight": "Example Mod Tab",
+  "block.fatestaynight.example_block": "Example Block",
+  "item.fatestaynight.example_item": "Example Item",
+
+  "fatestaynight.configuration.title": "Fate/Stay Night Configs",
+  "fatestaynight.configuration.section.fatestaynight.common.toml": "Fate/Stay Night Configs",
+  "fatestaynight.configuration.section.fatestaynight.common.toml.title": "Fate/Stay Night Configs",
+  "fatestaynight.configuration.items": "Item List",
+  "fatestaynight.configuration.logDirtBlock": "Log Dirt Block",
+  "fatestaynight.configuration.magicNumberIntroduction": "Magic Number Text",
+  "fatestaynight.configuration.magicNumber": "Magic Number"
+}
